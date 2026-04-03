@@ -1,0 +1,28 @@
+# Dependencies & build
+**/node_modules/
+**/.nuxt/
+**/.output/
+**/dist/
+
+# .NET
+**/bin/
+**/obj/
+*.user
+*.DotSettings.user
+
+# IDE / OS
+.idea/
+.vs/
+*.suo
+.DS_Store
+Thumbs.db
+
+# Logs & env
+*.log
+.env
+.env.*
+!.env.example
+
+# SQLite (datos locales; descomenta si no quieres versionar la BD)
+# **/App_Data/*.db
+# **/App_Data/*.db-*
